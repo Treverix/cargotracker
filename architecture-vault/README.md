@@ -46,9 +46,9 @@ skipped (no inventory file is configured).
 | MOD | `MOD-01 Cargo Tracker Web Application` (the one `.war`) |
 | IM, FEAT | `IM-01 Shipping Operations` groups `FEAT-01 Booking and Routing`, `FEAT-02 Cargo Tracking`, `FEAT-03 Handling Registration`; every entry point is in exactly one feature |
 | APP | `APP-001 Cargo Administration`, `APP-002 Cargo Booking`, `APP-003 Public Cargo Tracking`, `APP-004 Mobile Event Logger` |
-| SVC | `SVC-001 Handling Report Service` (REST), `SVC-002 Realtime Cargo Tracking Service` (SSE), `SVC-003 Graph Traversal Service` (REST, pathfinder), `SVC-004 Handling Event Registration Consumer` (JMS) |
-| JOB | `JOB-001 Upload Directory Scan` (scheduled), `JOB-002 Cargo Inspection` (event-driven, JMS) |
-| UC | `UC-ADM-001`, `UC-ADM-002`, `UC-BOOK-001`, `UC-TRK-001`, `UC-HDL-001`, shared `UC-STD-001 Register handling event` (used by APP-004, SVC-001, SVC-004, JOB-001) |
+| SVC | `SVC-0001 Handling Report Service` (REST), `SVC-0002 Realtime Cargo Tracking Service` (SSE), `SVC-0003 Graph Traversal Service` (REST, pathfinder), `SVC-0004 Handling Event Registration Consumer` (JMS) |
+| JOB | `JOB-0001 Upload Directory Scan` (scheduled), `JOB-0002 Cargo Inspection` (event-driven, JMS) |
+| UC | `UC-ADM-001`, `UC-ADM-002`, `UC-BOOK-001`, `UC-TRK-001`, `UC-HDL-001`, shared `UC-STD-001 Register handling event` (used by APP-004, SVC-0001, SVC-0004, JOB-0001) |
 | INT | `INT-ADM-001`, `INT-ADM-002`, `INT-BOOK-001`, `INT-BOOK-002`, `INT-TRK-001`, `INT-TRK-002` (opt-out), `INT-HDL-001`, shared `INT-STD-001` |
 | BR | `BR-BOOK-0001`, `BR-BOOK-0002`, `BR-HDL-0001`, shared `BR-STD-0001` to `BR-STD-0003` |
 
@@ -76,13 +76,13 @@ line holding `@trace`. Target names follow backbone §5.3.
 | same | 71 | Javadoc tag line on method | UC-TRK-001, INT-TRK-001 | method `#onTrackById()` |
 | `interfaces/handling/mobile/EventLogger.java` | 36 | multi-line block comment (`/* … */`, not Javadoc) | APP-004 | class |
 | same | 195 | `//` | INT-STD-001 | method `#submit()` |
-| `interfaces/handling/rest/HandlingReportService.java` | 24 | Javadoc tag line on class | SVC-001 | class |
+| `interfaces/handling/rest/HandlingReportService.java` | 24 | Javadoc tag line on class | SVC-0001 | class |
 | same | 32 | `//`, annotations between | UC-STD-001, INT-STD-001 | method `#submitReport(HandlingReport)` |
-| `interfaces/booking/sse/RealtimeCargoTrackingService.java` | 24 | `//` | SVC-002 | class |
-| `src/main/java/org/eclipse/pathfinder/api/GraphTraversalService.java` | 33 | `//` on a method with a long, annotated signature | SVC-003 | method `org.eclipse.pathfinder.api.GraphTraversalService#findShortestPath(String,String,String)` (span test) |
-| `infrastructure/messaging/jms/HandlingEventRegistrationAttemptConsumer.java` | 15 | `//`, multi-line annotation between | SVC-004 | class |
-| `infrastructure/messaging/jms/CargoHandledConsumer.java` | 21 | `//`, multi-line annotation between | JOB-002 | class |
-| `interfaces/handling/file/UploadDirectoryScanner.java` | 17 | Javadoc tag line on class | JOB-001 | class |
+| `interfaces/booking/sse/RealtimeCargoTrackingService.java` | 24 | `//` | SVC-0002 | class |
+| `src/main/java/org/eclipse/pathfinder/api/GraphTraversalService.java` | 33 | `//` on a method with a long, annotated signature | SVC-0003 | method `org.eclipse.pathfinder.api.GraphTraversalService#findShortestPath(String,String,String)` (span test) |
+| `infrastructure/messaging/jms/HandlingEventRegistrationAttemptConsumer.java` | 15 | `//`, multi-line annotation between | SVC-0004 | class |
+| `infrastructure/messaging/jms/CargoHandledConsumer.java` | 21 | `//`, multi-line annotation between | JOB-0002 | class |
+| `interfaces/handling/file/UploadDirectoryScanner.java` | 17 | Javadoc tag line on class | JOB-0001 | class |
 | same | 24 | `//`, annotation with trailing comment between | UC-STD-001 | method `#processFiles()` |
 | `application/internal/DefaultCargoInspectionService.java` | 23 | `//` continuation, `@Override` between | UC-HDL-001, INT-HDL-001 | method `#inspectCargo(TrackingId)` |
 | `domain/model/cargo/Itinerary.java` | 57 | Javadoc tag line on method | BR-HDL-0001 | method `#isExpected(HandlingEvent)` |

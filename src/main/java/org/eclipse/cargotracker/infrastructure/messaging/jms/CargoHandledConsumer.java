@@ -18,7 +18,7 @@ import org.eclipse.cargotracker.domain.model.cargo.TrackingId;
  * <p>This is a programmatic hook into the JMS infrastructure to make cargo inspection
  * message-driven.
  */
-// @trace JOB-002
+// @trace JOB-0002
 @MessageDriven(
     activationConfig = {
       @ActivationConfigProperty(

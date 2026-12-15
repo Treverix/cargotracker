@@ -9,7 +9,7 @@ applications:
   - "[[APP-001 Cargo Administration]]"
   - "[[APP-002 Cargo Booking]]"
 services:
-  - "[[SVC-003 Graph Traversal Service]]"
+  - "[[SVC-0003 Graph Traversal Service]]"
 jobs:
 created: 2026-12-15T13:00
 updated: 2026-12-15T13:00

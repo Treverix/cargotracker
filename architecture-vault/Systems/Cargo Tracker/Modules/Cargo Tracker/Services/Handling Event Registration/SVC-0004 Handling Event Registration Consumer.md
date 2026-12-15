@@ -12,7 +12,7 @@ created: 2026-12-15T13:00
 updated: 2026-12-15T13:00
 ---
 
-# SVC-004 Handling Event Registration Consumer
+# SVC-0004 Handling Event Registration Consumer
 
 `= this.purpose`
 

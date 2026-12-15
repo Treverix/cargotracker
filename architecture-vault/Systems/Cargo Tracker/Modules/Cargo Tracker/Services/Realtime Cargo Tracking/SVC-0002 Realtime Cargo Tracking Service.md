@@ -11,7 +11,7 @@ created: 2026-12-15T13:00
 updated: 2026-12-15T13:00
 ---
 
-# SVC-002 Realtime Cargo Tracking Service
+# SVC-0002 Realtime Cargo Tracking Service
 
 `= this.purpose`
 

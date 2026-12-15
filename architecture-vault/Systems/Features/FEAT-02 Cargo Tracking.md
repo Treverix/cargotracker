@@ -8,7 +8,7 @@ target_module: "[[IM-01 Shipping Operations]]"
 applications:
   - "[[APP-003 Public Cargo Tracking]]"
 services:
-  - "[[SVC-002 Realtime Cargo Tracking Service]]"
+  - "[[SVC-0002 Realtime Cargo Tracking Service]]"
 jobs:
 created: 2026-12-15T13:00
 updated: 2026-12-15T13:00

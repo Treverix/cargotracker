@@ -2,7 +2,7 @@
 type: interaction
 purpose: The system recalculates the delivery and raises misdirected or unloaded-at-destination events
 scope: application
-owner: "[[JOB-002 Cargo Inspection]]"
+owner: "[[JOB-0002 Cargo Inspection]]"
 parent: "[[UC-HDL-001 Inspect handled cargo]]"
 maturity: 1
 trigger: system
