@@ -78,6 +78,7 @@ public class ChangeDestination implements Serializable {
     cargo = bookingServiceFacade.loadCargoForRouting(trackingId);
   }
 
+  // @trace UC-ADM-002, INT-ADM-002
   public void changeDestination() {
     bookingServiceFacade.changeDestination(trackingId, destinationUnlocode);
     // PF.current().dialog().closeDynamic("DONE");

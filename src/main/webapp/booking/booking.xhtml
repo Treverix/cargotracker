@@ -11,6 +11,7 @@
       <h:form id="container" style="display: none">
         <p:outputLabel value="1. Choose the origin of the new cargo" />
         <hr />
+        <!-- @trace INT-BOOK-001 -->
         <p:selectOneMenu id="origin" value="#{booking.originUnlocode}">
           <f:selectItems value="#{booking.locations}" var="location"
             itemLabel="#{location.name}" itemValue="#{location.unLocode}" />

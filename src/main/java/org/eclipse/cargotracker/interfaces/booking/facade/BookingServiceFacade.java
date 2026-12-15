@@ -11,6 +11,7 @@ import org.eclipse.cargotracker.interfaces.booking.facade.dto.RouteCandidate;
  * This facade shields the domain layer - model, services, repositories - from concerns about such
  * things as the user interface and remote communication.
  */
+// @trace APP-001, APP-002
 public interface BookingServiceFacade {
 
   String bookNewCargo(String origin, String destination, LocalDate arrivalDeadline);

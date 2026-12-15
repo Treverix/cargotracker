@@ -20,6 +20,8 @@ public class DefaultCargoInspectionService implements CargoInspectionService {
   @Inject private CargoRepository cargoRepository;
   @Inject private HandlingEventRepository handlingEventRepository;
 
+  // @trace UC-HDL-001,
+  // INT-HDL-001
   @Override
   public void inspectCargo(TrackingId trackingId) {
     Cargo cargo = cargoRepository.find(trackingId);

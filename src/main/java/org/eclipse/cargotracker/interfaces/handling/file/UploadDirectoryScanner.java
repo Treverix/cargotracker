@@ -13,12 +13,15 @@ import jakarta.ejb.TransactionManagementType;
  * registrations from the contents by calling a batch job.
  *
  * <p>Files that fail to parse are moved into a separate directory, successful files are deleted.
+ *
+ * @trace JOB-001
  */
 @Stateless
 @PermitAll
 @TransactionManagement(TransactionManagementType.BEAN) // Batch steps manage their own transactions.
 public class UploadDirectoryScanner {
 
+  // @trace UC-STD-001
   @Schedule(minute = "*/2", hour = "*") // In production, run every fifteen minutes
   public void processFiles() {
     JobOperator jobOperator = BatchRuntime.getJobOperator();

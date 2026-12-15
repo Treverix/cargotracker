@@ -20,6 +20,7 @@ import org.eclipse.cargotracker.interfaces.booking.facade.dto.CargoRoute;
  * is never any one perfect solution for all situations, so we've chosen to demonstrate two
  * polarized ways to build user interfaces.
  */
+// @trace APP-001
 @Named
 @RequestScoped
 public class ListCargo {

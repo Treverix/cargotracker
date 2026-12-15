@@ -12,6 +12,7 @@ import org.eclipse.cargotracker.domain.model.handling.CannotCreateHandlingEventE
 import org.eclipse.cargotracker.interfaces.handling.HandlingEventRegistrationAttempt;
 
 /** Consumes handling event registration attempt messages and delegates to proper registration. */
+// @trace SVC-004
 @MessageDriven(
     activationConfig = {
       @ActivationConfigProperty(

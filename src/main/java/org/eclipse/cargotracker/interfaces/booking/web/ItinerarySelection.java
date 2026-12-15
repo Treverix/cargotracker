@@ -56,6 +56,10 @@ public class ItinerarySelection implements Serializable {
     routeCandidates = bookingServiceFacade.requestPossibleRoutesForCargo(trackingId);
   }
 
+  /*
+   * @trace UC-ADM-001,
+   *   INT-ADM-001, BR-STD-0002
+   */
   public String assignItinerary(int routeIndex) {
     RouteCandidate route = routeCandidates.get(routeIndex);
     bookingServiceFacade.assignCargoToRoute(trackingId, route);
