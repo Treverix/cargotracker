@@ -8,6 +8,8 @@
     <div class="ui-g-2" id="leftCol"></div>
     <div class="ui-g-8" id="mainCol">
       <br />
+      <!-- @trace UC-BOOK-001,
+           INT-BOOK-002 -->
       <h:form id="dateForm">
         <p:outputLabel
           value="3. Set the arrival deadline for this new #{booking.originName}-#{booking.destinationName} cargo " />
@@ -19,6 +21,7 @@
             <p:ajax event="dateSelect" listener="#{booking.deadlineUpdated}" />
           </p:calendar>
         </h:panelGrid>
+        <!-- @trace BR-BOOK-0002 -->
         <h:panelGrid columns="1" id="durationPanel"
           styleClass="registrationPanelGrid" style="margin: 0 auto;">
           <p:outputLabel value="A journey can't start and end the same day!"

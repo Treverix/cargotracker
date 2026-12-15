@@ -253,6 +253,7 @@ public class HandlingEvent implements Serializable {
    * Handling event type. Either requires or prohibits a carrier movement association, it's never
    * optional.
    */
+  // @trace BR-STD-0003
   public enum Type {
 
     // Loaded onto voyage from port location.

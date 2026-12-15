@@ -30,6 +30,7 @@ public class GraphTraversalService {
   private final Random random = new Random();
   @Inject private GraphDao dao;
 
+  // @trace SVC-003
   @GET
   @Path("/shortest-path")
   @Produces({"application/json", "application/xml; qs=.75"})

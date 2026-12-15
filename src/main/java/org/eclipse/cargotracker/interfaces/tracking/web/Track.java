@@ -29,6 +29,7 @@ import org.eclipse.cargotracker.domain.model.handling.HandlingEventRepository;
  *
  * <p>In some very simplistic cases, it is fine to not use even an adapter.
  */
+// @trace APP-003
 @Named("public.track")
 @ViewScoped
 public class Track implements Serializable {
@@ -64,6 +65,11 @@ public class Track implements Serializable {
     }
   }
 
+  /**
+   * Looks up the cargo for the entered tracking ID.
+   *
+   * @trace UC-TRK-001, INT-TRK-001
+   */
   public void onTrackById() {
     Cargo cargo = cargoRepository.find(new TrackingId(trackingId));
 

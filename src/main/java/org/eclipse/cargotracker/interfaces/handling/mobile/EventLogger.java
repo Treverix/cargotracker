@@ -32,6 +32,9 @@ import org.eclipse.cargotracker.domain.model.voyage.VoyageRepository;
 import org.eclipse.cargotracker.interfaces.handling.HandlingEventRegistrationAttempt;
 import org.primefaces.event.FlowEvent;
 
+/*
+ * @trace APP-004
+ */
 @Named
 @ViewScoped
 public class EventLogger implements Serializable {
@@ -189,6 +192,7 @@ public class EventLogger implements Serializable {
     return true;
   }
 
+  // @trace INT-STD-001
   public void submit() {
     VoyageNumber voyage;
 

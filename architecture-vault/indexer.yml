@@ -1,0 +1,14 @@
+# Indexer configuration for this repository (backbone spec V1.2, section 4).
+# Run from anywhere:  indexer --config architecture-vault/indexer.yml validate
+# Relative paths resolve against this file's folder.
+indexer:
+  vault:
+    path: .
+    documentation-root: Systems
+    name: Cargo Tracker Architecture
+  repositories:
+    cargotracker:
+      path: ..
+      web-url: https://github.com/Treverix/cargotracker
+  index:
+    file: ../target/indexer-index.json   # target/ is git-ignored, so scans keep the clone clean

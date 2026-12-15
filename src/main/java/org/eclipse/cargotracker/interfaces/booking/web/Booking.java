@@ -24,6 +24,8 @@ import org.primefaces.PrimeFaces;
  * this approach is generally preferred to the one taken in the tracking controller. However, there
  * is never any one perfect solution for all situations, so we've chosen to demonstrate two
  * polarized ways to build user interfaces.
+ *
+ * @trace APP-002
  */
 @Named
 @FlowScoped("booking")
@@ -54,6 +56,7 @@ public class Booking implements Serializable {
     locations = bookingServiceFacade.listShippingLocations();
   }
 
+  /* @trace INT-BOOK-001, BR-BOOK-0001 */
   public List<Location> getLocations() {
     List<Location> filteredLocations = new ArrayList<>();
     String locationToRemove = null;
@@ -136,6 +139,7 @@ public class Booking implements Serializable {
     return bookable;
   }
 
+  // @trace INT-BOOK-002, BR-BOOK-0002
   public void deadlineUpdated() {
     duration = ChronoUnit.DAYS.between(today, arrivalDeadline);
 
@@ -149,11 +153,15 @@ public class Booking implements Serializable {
     PrimeFaces.current().ajax().update("dateForm:bookBtn");
   }
 
+  // @trace UC-BOOK-001,
+  //   BR-BOOK-0001
   public String register() {
     if (!originUnlocode.equals(destinationUnlocode)) {
       bookingServiceFacade.bookNewCargo(originUnlocode, destinationUnlocode, arrivalDeadline);
     } else {
       // UI now prevents from selecting same origin/destination
+      // A marker inside a method body is ignored by the indexer:
+      // @trace BR-BOOK-0001
       FacesMessage message = new FacesMessage("Origin and destination cannot be the same.");
       message.setSeverity(FacesMessage.SEVERITY_ERROR);
       context.addMessage(null, message);

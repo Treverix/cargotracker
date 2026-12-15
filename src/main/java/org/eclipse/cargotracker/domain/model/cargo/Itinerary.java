@@ -51,7 +51,11 @@ public class Itinerary implements Serializable {
     return Collections.unmodifiableList(legs);
   }
 
-  /** Test if the given handling event is expected when executing this itinerary. */
+  /**
+   * Test if the given handling event is expected when executing this itinerary.
+   *
+   * @trace BR-HDL-0001
+   */
   public boolean isExpected(HandlingEvent event) {
     if (legs.isEmpty()) {
       return true;

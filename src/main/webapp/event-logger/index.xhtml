@@ -12,6 +12,7 @@
 <h:body>
   <h:form>
     <p:growl id="growl" showDetail="true" life="1000" />
+    <!-- @trace INT-STD-001 -->
     <p:wizard flowListener="#{eventLogger.onFlowProcess}"
       onnext="hideBackButton()" widgetVar="eventLogger">
 

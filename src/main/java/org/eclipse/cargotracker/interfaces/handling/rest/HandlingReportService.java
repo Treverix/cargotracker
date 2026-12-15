@@ -20,6 +20,8 @@ import org.eclipse.cargotracker.interfaces.handling.HandlingEventRegistrationAtt
  * This REST end-point implementation performs basic validation and parsing of incoming data, and in
  * case of a valid registration attempt, sends an asynchronous message with the information to the
  * handling event registration system for proper registration.
+ *
+ * @trace SVC-001
  */
 @Stateless
 @Path("/handling")
@@ -27,6 +29,7 @@ public class HandlingReportService {
 
   @Inject private ApplicationEvents applicationEvents;
 
+  // @trace UC-STD-001, INT-STD-001
   @POST
   @Path("/reports")
   @Consumes({"application/json", "application/xml"})

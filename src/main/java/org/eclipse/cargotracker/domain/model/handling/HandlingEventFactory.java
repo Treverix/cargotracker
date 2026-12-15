@@ -36,6 +36,7 @@ public class HandlingEventFactory implements Serializable {
    * @throws UnknownLocationException if there's no location with this UN Locode
    * @throws CannotCreateHandlingEventException if the event cannot be constructed for another
    *     reason, such as invalid event type or missing required values
+   * @trace BR-STD-0001
    */
   public HandlingEvent createHandlingEvent(
       LocalDateTime registrationTime,

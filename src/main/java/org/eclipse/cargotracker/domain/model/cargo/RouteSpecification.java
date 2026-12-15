@@ -37,6 +37,7 @@ public class RouteSpecification extends AbstractSpecification<Itinerary> impleme
    * @param origin origin location - can't be the same as the destination
    * @param destination destination location - can't be the same as the origin
    * @param arrivalDeadline arrival deadline
+   * @trace BR-BOOK-0001
    */
   public RouteSpecification(Location origin, Location destination, LocalDate arrivalDeadline) {
     Objects.requireNonNull(origin, "Origin is required");
@@ -63,6 +64,7 @@ public class RouteSpecification extends AbstractSpecification<Itinerary> impleme
     return arrivalDeadline;
   }
 
+  /* @trace BR-STD-0002 */
   @Override
   public boolean isSatisfiedBy(Itinerary itinerary) {
     return itinerary != null
