@@ -1,19 +1,18 @@
 ---
 type: service
-purpose: REST endpoint that accepts handling reports
+purpose: Pathfinder REST service that proposes routes between two locations
 scope: module
 owner: "[[MOD-01 Cargo Tracker Web Application]]"
 parent: "[[MOD-01 Cargo Tracker Web Application]]"
 maturity: 1
 access: rest
 use_cases:
-  - "[[UC-STD-001 Register handling event]]"
 created: 2026-12-15T13:00
 updated: 2026-12-15T13:00
 ---
 
-# SVC-001 Handling Report Service
+# SVC-0003 Graph Traversal Service
 
 `= this.purpose`
 
-Code: `interfaces/handling/rest/HandlingReportService` (`POST /rest/handling/reports`).
+Code: `org.eclipse.pathfinder.api.GraphTraversalService` (`GET /rest/graph-traversal/shortest-path`).

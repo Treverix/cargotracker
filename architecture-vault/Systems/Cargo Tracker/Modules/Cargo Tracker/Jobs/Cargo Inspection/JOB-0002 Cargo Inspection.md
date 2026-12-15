@@ -12,7 +12,7 @@ created: 2026-12-15T13:00
 updated: 2026-12-15T13:00
 ---
 
-# JOB-002 Cargo Inspection
+# JOB-0002 Cargo Inspection
 
 `= this.purpose`
 

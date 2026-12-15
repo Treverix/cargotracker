@@ -2,8 +2,8 @@
 type: use_case
 purpose: Check a cargo for misdirection and arrival after a handling event
 scope: application
-owner: "[[JOB-002 Cargo Inspection]]"
-parent: "[[JOB-002 Cargo Inspection]]"
+owner: "[[JOB-0002 Cargo Inspection]]"
+parent: "[[JOB-0002 Cargo Inspection]]"
 maturity: 1
 interactions:
   - "[[INT-HDL-001 Inspect cargo after handling]]"

@@ -21,7 +21,7 @@ import org.eclipse.cargotracker.domain.model.cargo.CargoRepository;
 import org.eclipse.cargotracker.infrastructure.events.cdi.CargoUpdated;
 
 /** Sever-sent events service for tracking all cargo in real time. */
-// @trace SVC-002
+// @trace SVC-0002
 @Singleton
 @Path("/cargo")
 public class RealtimeCargoTrackingService {

@@ -12,13 +12,13 @@ applications:
   - "[[APP-003 Public Cargo Tracking]]"
   - "[[APP-004 Mobile Event Logger]]"
 services:
-  - "[[SVC-001 Handling Report Service]]"
-  - "[[SVC-002 Realtime Cargo Tracking Service]]"
-  - "[[SVC-003 Graph Traversal Service]]"
-  - "[[SVC-004 Handling Event Registration Consumer]]"
+  - "[[SVC-0001 Handling Report Service]]"
+  - "[[SVC-0002 Realtime Cargo Tracking Service]]"
+  - "[[SVC-0003 Graph Traversal Service]]"
+  - "[[SVC-0004 Handling Event Registration Consumer]]"
 jobs:
-  - "[[JOB-001 Upload Directory Scan]]"
-  - "[[JOB-002 Cargo Inspection]]"
+  - "[[JOB-0001 Upload Directory Scan]]"
+  - "[[JOB-0002 Cargo Inspection]]"
 created: 2026-12-15T13:00
 updated: 2026-12-15T13:00
 ---

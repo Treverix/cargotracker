@@ -2,7 +2,7 @@
 type: business_rule
 purpose: A handling event that the itinerary does not expect marks the cargo as misdirected
 scope: application
-owner: "[[JOB-002 Cargo Inspection]]"
+owner: "[[JOB-0002 Cargo Inspection]]"
 parent: "[[INT-HDL-001 Inspect cargo after handling]]"
 maturity: 1
 rule_type:

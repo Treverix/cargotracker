@@ -21,7 +21,7 @@ import org.eclipse.cargotracker.interfaces.handling.HandlingEventRegistrationAtt
  * case of a valid registration attempt, sends an asynchronous message with the information to the
  * handling event registration system for proper registration.
  *
- * @trace SVC-001
+ * @trace SVC-0001
  */
 @Stateless
 @Path("/handling")
