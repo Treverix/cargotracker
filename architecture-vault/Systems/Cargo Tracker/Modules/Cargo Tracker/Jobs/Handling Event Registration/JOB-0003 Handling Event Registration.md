@@ -1,18 +1,18 @@
 ---
-type: service
+type: job
 purpose: JMS consumer that registers handling events from registration attempts
 scope: module
 owner: "[[MOD-01 Cargo Tracker Web Application]]"
 parent: "[[MOD-01 Cargo Tracker Web Application]]"
 maturity: 1
-access: jms
+trigger_type: jms
 use_cases:
   - "[[UC-STD-001 Register handling event]]"
 created: 2026-12-15T13:00
-updated: 2026-12-15T13:00
+updated: 2026-12-28T22:20
 ---
 
-# SVC-0004 Handling Event Registration Consumer
+# JOB-0003 Handling Event Registration
 
 `= this.purpose`
 

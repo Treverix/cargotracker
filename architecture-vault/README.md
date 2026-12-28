@@ -46,9 +46,9 @@ skipped (no inventory file is configured).
 | MOD | `MOD-01 Cargo Tracker Web Application` (the one `.war`) |
 | IM, FEAT | `IM-01 Shipping Operations` groups `FEAT-01 Booking and Routing`, `FEAT-02 Cargo Tracking`, `FEAT-03 Handling Registration`; every entry point is in exactly one feature |
 | APP | `APP-001 Cargo Administration`, `APP-002 Cargo Booking`, `APP-003 Public Cargo Tracking`, `APP-004 Mobile Event Logger` |
-| SVC | `SVC-0001 Handling Report Service` (REST), `SVC-0002 Realtime Cargo Tracking Service` (SSE), `SVC-0003 Graph Traversal Service` (REST, pathfinder), `SVC-0004 Handling Event Registration Consumer` (JMS) |
-| JOB | `JOB-0001 Upload Directory Scan` (scheduled), `JOB-0002 Cargo Inspection` (event-driven, JMS) |
-| UC | `UC-ADM-001`, `UC-ADM-002`, `UC-BOOK-001`, `UC-TRK-001`, `UC-HDL-001`, shared `UC-STD-001 Register handling event` (used by APP-004, SVC-0001, SVC-0004, JOB-0001) |
+| SVC | `SVC-0001 Handling Report Service` (REST), `SVC-0002 Realtime Cargo Tracking Service` (SSE), `SVC-0003 Graph Traversal Service` (REST, pathfinder) |
+| JOB | `JOB-0001 Upload Directory Scan` (scheduled), `JOB-0002 Cargo Inspection` (JMS), `JOB-0003 Handling Event Registration` (JMS) |
+| UC | `UC-ADM-001`, `UC-ADM-002`, `UC-BOOK-001`, `UC-TRK-001`, `UC-HDL-001`, shared `UC-STD-001 Register handling event` (used by APP-004, SVC-0001, JOB-0001, JOB-0003) |
 | INT | `INT-ADM-001`, `INT-ADM-002`, `INT-BOOK-001`, `INT-BOOK-002`, `INT-TRK-001`, `INT-TRK-002` (opt-out), `INT-HDL-001`, shared `INT-STD-001` |
 | BR | `BR-BOOK-0001`, `BR-BOOK-0002`, `BR-HDL-0001`, shared `BR-STD-0001` to `BR-STD-0003` |
 
@@ -80,7 +80,7 @@ line holding `@trace`. Target names follow backbone §5.3.
 | same | 32 | `//`, annotations between | UC-STD-001, INT-STD-001 | method `#submitReport(HandlingReport)` |
 | `interfaces/booking/sse/RealtimeCargoTrackingService.java` | 24 | `//` | SVC-0002 | class |
 | `src/main/java/org/eclipse/pathfinder/api/GraphTraversalService.java` | 33 | `//` on a method with a long, annotated signature | SVC-0003 | method `org.eclipse.pathfinder.api.GraphTraversalService#findShortestPath(String,String,String)` (span test) |
-| `infrastructure/messaging/jms/HandlingEventRegistrationAttemptConsumer.java` | 15 | `//`, multi-line annotation between | SVC-0004 | class |
+| `infrastructure/messaging/jms/HandlingEventRegistrationAttemptConsumer.java` | 15 | `//`, multi-line annotation between | JOB-0003 | class |
 | `infrastructure/messaging/jms/CargoHandledConsumer.java` | 21 | `//`, multi-line annotation between | JOB-0002 | class |
 | `interfaces/handling/file/UploadDirectoryScanner.java` | 17 | Javadoc tag line on class | JOB-0001 | class |
 | same | 24 | `//`, annotation with trailing comment between | UC-STD-001 | method `#processFiles()` |
