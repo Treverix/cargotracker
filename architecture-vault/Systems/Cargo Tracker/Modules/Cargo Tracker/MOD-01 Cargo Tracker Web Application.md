@@ -1,7 +1,7 @@
 ---
 type: module
 purpose: The cargo-tracker.war with all applications, services and jobs
-scope: module
+scope: standard
 owner: "[[SYS-1 Cargo Tracker]]"
 parent: "[[SYS-1 Cargo Tracker]]"
 maturity: 1
@@ -20,7 +20,7 @@ jobs:
   - "[[JOB-0002 Cargo Inspection]]"
   - "[[JOB-0003 Handling Event Registration]]"
 created: 2026-12-15T13:00
-updated: 2026-12-28T22:20
+updated: 2026-12-28T22:28
 ---
 
 # MOD-01 Cargo Tracker Web Application

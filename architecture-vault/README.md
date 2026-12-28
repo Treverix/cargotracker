@@ -26,7 +26,7 @@ fork is not a separate `master`-only vault repository like the real one. For `sy
 ## Running the indexer
 
 ```
-indexer --config architecture-vault/indexer.yml validate
+indexer validate --config architecture-vault/indexer.yml
 ```
 
 The index is written to `target/indexer-index.json`, which is git-ignored, so a scan leaves the
