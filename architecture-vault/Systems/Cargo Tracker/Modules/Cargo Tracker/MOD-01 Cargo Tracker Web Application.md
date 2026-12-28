@@ -15,12 +15,12 @@ services:
   - "[[SVC-0001 Handling Report Service]]"
   - "[[SVC-0002 Realtime Cargo Tracking Service]]"
   - "[[SVC-0003 Graph Traversal Service]]"
-  - "[[SVC-0004 Handling Event Registration Consumer]]"
 jobs:
   - "[[JOB-0001 Upload Directory Scan]]"
   - "[[JOB-0002 Cargo Inspection]]"
+  - "[[JOB-0003 Handling Event Registration]]"
 created: 2026-12-15T13:00
-updated: 2026-12-15T13:00
+updated: 2026-12-28T22:20
 ---
 
 # MOD-01 Cargo Tracker Web Application
